@@ -1,5 +1,5 @@
 # Web Tools
-[![Downloads](https://img.shields.io/github/downloads/BlindZoneApps/web-tools-apk/total.svg?color=blue?style=flat)](https://BlindZoneApps/web-tools-apk/releases/latest) [![Version](https://img.shields.io/github/v/release/BlindZoneApps/web-tools-apk??color=bluelabel=version)](https://BlindZoneApps/web-tools-apk/releases)
+[![Downloads](https://img.shields.io/github/downloads/BlindZoneApps/web-tools-apk/total.svg?color=blue&style=flat)](https://github.com/BlindZoneApps/web-tools-apk/releases/latest) [![Version](https://img.shields.io/github/v/release/BlindZoneApps/web-tools-apk?color=blue&label=version)](https://github.com/BlindZoneApps/web-tools-apk/releases)
 
 Web Tools is a powerful set of network utilities for managing servers, testing websites and diagnosing connectivity issues — right from your Android device.
 
@@ -28,10 +28,11 @@ Download web tools apk
 ## Screenshots
 <table>
   <tr>
-    <td><img src="assets/screen1.png" alt="Web tools app screen"></td>
-    <td><img src="assets/screen2.png" alt="Reachability tool"></td>
-    <td><img src="assets/screen3.png" alt="Source editor"></td>
-	</tr>
+    <td><img src="assets/screen1.png" alt="Web Tools - tools list"></td>
+    <td><img src="assets/screen2.png" alt="HTTP response analysis"></td>
+    <td><img src="assets/screen3.png" alt="Ping your site from global locations"></td>
+    <td><img src="assets/screen4.png" alt="Source editor"></td>
+  </tr>
 </table>
   
 ## Compatibility
